@@ -26,12 +26,15 @@ always come out finished.
   My first real security write-up.
 - **Water tracker** — an Android app to log drinking water, from the app itself,
   a home screen widget, or a notification. My first try at Kotlin + Jetpack Compose.
+- **Servo** — a browser engine written in Rust. I built it from source on Windows and it
+  actually loads pages (slowly, mine is a debug build). First time I had to fight a real
+  compiler toolchain instead of `pip install`.
 
 ## What I'm learning
 
-Python, Flask, OpenCV, PySide6, git, threading — really just whatever the
-current project needs. My code is messy and I still google basic stuff every
-day, but it works a little more often than it used to.
+Python, Flask, OpenCV, PySide6, git, threading, a bit of Rust — really just
+whatever the current project needs. My code is messy and I still google basic
+stuff every day, but it works a little more often than it used to.
 
 Lately I've been leaning into security stuff. My own PC got hit by an
 infostealer through a fake CAPTCHA page, and instead of just reinstalling I
