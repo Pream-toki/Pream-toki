@@ -29,12 +29,46 @@ always come out finished.
 - **Servo** — a browser engine written in Rust. I built it from source on Windows and it
   actually loads pages (slowly, mine is a debug build). First time I had to fight a real
   compiler toolchain instead of `pip install`.
+- **Portal Keeper** ([repo](https://github.com/Pream-toki/portal-keeper)) — a tiny
+  Windows tray app in Rust plus an Android app that signs me back into the campus
+  Wi-Fi login page in the background, so downloads and calls don't die when the
+  portal kicks me out. It reads which network I'm on and picks that account by itself.
+- **Bangkok Drive** — an online Bangkok driving game: real OpenStreetMap buildings
+  and roads, a Three.js client, and a small Node server that I load-tested with 50
+  fake players. Built to run for ฿0 a month, so it's not up on the internet yet.
+- **Trailbook** — a local web app that turns my camera roll into a map and a printed
+  photo book. It reads the date and GPS from each photo's EXIF, groups them into
+  stops, and never uploads anything. Vite + MapLibre.
+- **Messenger bot for a school** ([repo](https://github.com/Pream-toki/messenger-bot)) —
+  a 24/7 Burmese Facebook Messenger bot for PO Smart Education (GED and Pre-GED
+  classes). Cloudflare Workers + D1 + KV, Gemini with a Groq fallback, a Telegram
+  admin bot, and exact answers for phone, timetable and price questions so the model
+  can't make things up. My first thing actually running for real users.
+- **Rush** — a Windows computer agent in Rust. Hold F8 and talk (or type a task),
+  it looks at my screen, asks a vision model what to do, then clicks and types for me.
+  One small exe, not Electron.
+- **AI Reel Studio and my 3D shorts** — a one-command pipeline (Remotion + edge-tts +
+  ffmpeg) that turns a script into a captioned vertical video with voice, music and
+  sound effects. I used it, plus Blender and Three.js versions, to make short 3D
+  cartoon stories: a true-crime one about the man who stole the Mona Lisa, Burmese
+  history ones about the white elephant and Queen Shin Sawbu, a KBU first-week story,
+  an exam-day chain story, and a comedy called "I waved at a stranger... and ended up
+  at his birthday". A few are in English and a few in Burmese.
+- **Bolt** — an 8-second 3D film drawn in shaders: a small dock robot lifts his
+  lantern and the sea lights up in answer. I made it to try out a film-director skill.
+- **Language table (unfinished)** — a little Kaggle helper and a 117-language table of
+  "I love you" phrases. Still missing the ISO 639-2 codes and language families; the
+  notes are sitting in my projects folder.
+- **Aurora focus timer** — a small focus timer I built with Rune, a new Rust framework
+  that draws its UI on the GPU. Drifting aurora lights, a glass card, a 60-dot progress
+  ring, and 25/5/15 minute modes. A quick test to see if Rune is good for native tools.
 
 ## What I'm learning
 
-Python, Flask, OpenCV, PySide6, git, threading, a bit of Rust — really just
-whatever the current project needs. My code is messy and I still google basic
-stuff every day, but it works a little more often than it used to.
+Python, Flask, OpenCV, PySide6, git, threading, a bit of Rust — and lately a lot
+of JavaScript (Node, Three.js, Remotion) and Blender for 3D. Really just whatever
+the current project needs. My code is messy and I still google basic stuff every
+day, but it works a little more often than it used to.
 
 Lately I've been leaning into security stuff. My own PC got hit by an
 infostealer through a fake CAPTCHA page, and instead of just reinstalling I
